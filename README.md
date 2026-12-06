@@ -4,7 +4,7 @@ Mp3Player é um aplicativo mobile de reprodução e organização de músicas, d
 
 ## Sobre mim
 
-Meu nome é Davi Costa, tenho 17 anos e eu sempre tive interesse em tecnologia. Fiz esse projeto, pois estava estudando programação pela FreeCodeCamp, e queria ver na prática como um projeto completo era produzido, por pura curiosidade. Já que meu conhecimento técnico ainda era baixo, usei ferramentas como GitHub Copilot e Gemini para fazer pesquisas gerais, tirar dúvidas e fazer a sintaxe do app.
+Meu nome é Davi Costa e eu sempre tive interesse em tecnologia. Fiz esse projeto, pois estava estudando programação pela FreeCodeCamp, e queria ver na prática como um projeto completo era produzido, por pura curiosidade. Já que meu conhecimento técnico ainda era baixo, usei ferramentas como GitHub Copilot e Gemini para fazer pesquisas gerais, tirar dúvidas e fazer a sintaxe do app.
 
 Meu objetivo principal era aprender. Eu não sabia o que queria aprender na hora que comecei, mas, ao final, aprendi coisas como Git, API, bibliotecas, frameworks, usar o terminal e várias coisas úteis para alguém que só sabia o básico de lógica e sintaxe.
 
